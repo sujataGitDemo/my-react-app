@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-function Nestedarrayofobjects() {
+function Arrayofobject() {
   const [state, setState] = useState({
     character: "Outpost",
     location: "Resort",
@@ -67,4 +67,4 @@ function Nestedarrayofobjects() {
   );
 }
 
-export default Nestedarrayofobjects;
+export default Arrayofobject;

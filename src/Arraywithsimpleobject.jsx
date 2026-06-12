@@ -28,7 +28,7 @@ function Arraywithsimpleobject() {
 
   return (
     <div>
-      <h2>Array with Simple Object</h2>
+      <h3>Array with Simple Object</h3>
 
       {state.map((item) => (
         <div key={item.id}>
